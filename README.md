@@ -143,7 +143,7 @@ Change `verify_with_signing` parameter to verify requests from slack by `signing
 ```
 
 ## Documentation
-You'll find the documentation on [https://docs.spatie.be/laravel-slack-slash-command](https://docs.spatie.be/laravel-slack-slash-command).
+You'll find the documentation on [https://spatie.be/docs/laravel-slack-slash-command](https://spatie.be/docs/laravel-slack-slash-command).
 
 Find yourself stuck using the package? Found a bug? Do you have general questions or suggestions for improving the media library? Feel free to [create an issue on GitHub](https://github.com/spatie/laravel-slack-slash-command/issues), we'll try to address it as soon as possible.
 
